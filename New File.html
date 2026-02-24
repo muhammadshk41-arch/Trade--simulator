@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{
+  margin:0;
+  background:#0f172a;
+  font-family:Arial;
+}.chart-container{
+  display:flex;
+  flex-direction:column;
+  height:100vh;
+  width:100%;
+}
+
+.chart-box{
+  height:50vh;   /* Mobile ke liye perfect split */
+  width:100%;
+}
+
+iframe{
+  width:100%;
+  height:100%;
+  border:none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="chart-container">
+
+  <!-- Silver Chart (Upper) -->
+  <div class="chart-box">
+    <iframe
+      src="https://s.tradingview.com/widgetembed/?symbol=OANDA:XAGUSD&interval=15&theme=dark&style=1&toolbarbg=1e293b&hidelegend=1&hidesidetoolbar=1">
+    </iframe>
+  </div>
+
+  <!-- Gold Chart (Lower) -->
+  <div class="chart-box">
+    <iframe
+      src="https://s.tradingview.com/widgetembed/?symbol=OANDA:XAUUSD&interval=15&theme=dark&style=1&toolbarbg=1e293b&hidelegend=1&hidesidetoolbar=1">
+    </iframe>
+  </div>
+
+</div>
+
+</body>
+</html>
